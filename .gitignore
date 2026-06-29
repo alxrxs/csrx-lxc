@@ -1,0 +1,11 @@
+# Build artifacts / local state
+*.tar
+*.tar.gz
+*.tar.zst
+rootfs/
+*.log
+
+# Editor / OS cruft
+*.swp
+*~
+.DS_Store
